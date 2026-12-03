@@ -3,58 +3,56 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#126b43">
 <title>GREEN CORDIAL SCHOOL AND NURANI ACADEMY</title>
 <style>
-:root{--green:#167447;--light:#f3f8f5;--ink:#183126}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:var(--light);color:var(--ink)}
-header{background:var(--green);color:white;padding:22px 16px;text-align:center}
-header h1{font-size:21px;margin:8px 0}header p{margin:5px 0;font-size:14px}
-nav{display:flex;gap:8px;overflow:auto;padding:10px;background:white;position:sticky;top:0;box-shadow:0 2px 8px #0001}
-nav button{border:0;background:#e7f2eb;color:var(--green);padding:10px 13px;border-radius:8px;white-space:nowrap;font-weight:600}
-main{max-width:950px;margin:18px auto;padding:0 14px}
-.panel{background:white;border-radius:12px;padding:18px;margin-bottom:14px;box-shadow:0 2px 10px #0000000b}
-h2{font-size:19px;margin:0 0 12px;color:var(--green)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}
-.stat{background:#edf6f0;border-radius:10px;padding:15px}.stat b{display:block;font-size:24px;color:var(--green)}
-label{display:block;margin:10px 0 5px;font-weight:600}input,select{width:100%;padding:11px;border:1px solid #ccd9d0;border-radius:8px;font:inherit}
-.action{margin-top:12px;background:var(--green);color:white;border:0;padding:11px 16px;border-radius:8px;font:inherit}
-table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #e5ece7;text-align:left}
-small,.muted{color:#61766a}footer{text-align:center;padding:25px 12px;color:#61766a;font-size:13px}
-[hidden]{display:none!important}
+:root{--green:#126b43;--deep:#0a432c;--gold:#f4c430;--mint:#edf7f0;--ink:#183126}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f5f8f5;color:var(--ink);line-height:1.65}
+.hero{background:linear-gradient(135deg,var(--deep),var(--green));color:#fff;text-align:center;padding:28px 16px 30px}
+.logo{width:132px;height:132px;object-fit:contain;background:#000;border-radius:50%;border:4px solid var(--gold);padding:3px}
+.hero h1{font-size:clamp(20px,4vw,30px);line-height:1.35;margin:14px auto 6px;max-width:850px}
+.hero p{margin:5px auto;max-width:850px}
+.tagline{color:#ffe89a;font-weight:600}
+nav{position:sticky;top:0;z-index:5;background:#fff;display:flex;gap:8px;overflow-x:auto;padding:10px 12px;box-shadow:0 2px 10px #0001}
+nav a{white-space:nowrap;text-decoration:none;color:var(--green);background:var(--mint);padding:9px 14px;border-radius:9px;font-weight:650}
+main{max-width:1000px;margin:22px auto;padding:0 14px}
+.panel{background:#fff;border-radius:16px;padding:20px;margin:14px 0;box-shadow:0 3px 14px #173b2410}
+h2{font-size:21px;color:var(--green);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.tile{background:var(--mint);padding:16px;border-radius:12px}
+.tile b{display:block;color:var(--green);font-size:19px}
+.callout{border-left:4px solid var(--gold);padding:8px 13px;background:#fffaf0}
+footer{text-align:center;background:var(--deep);color:#e8f5ec;padding:24px 14px;margin-top:28px}
+footer a{color:#ffe89a}
 </style>
 </head>
 <body>
-<header>
-<div style="font-size:34px">🌿</div>
+<header class="hero">
+<img class="logo" src="school-logo.jpg" alt="Green Cordial School logo">
 <h1>GREEN CORDIAL SCHOOL AND NURANI ACADEMY</h1>
-<p>শিক্ষাই আলো • জ্ঞান, নৈতিকতা ও সাফল্যের পথে</p>
+<p class="tagline">শিক্ষাই আলো • জ্ঞান, নৈতিকতা ও সাফল্যের পথে</p>
 <p>১০৩, মুরাদপুর মাদ্রাসা রোড, জুরাইন, কদমতলী, ঢাকা-১২০৪।</p>
 </header>
 <nav>
-<button onclick="show('home')">হোম</button><button onclick="show('students')">শিক্ষার্থী</button>
-<button onclick="show('attendance')">উপস্থিতি</button><button onclick="show('fees')">বেতন</button>
-<button onclick="show('contact')">যোগাযোগ</button>
+<a href="#home">হোম</a><a href="#about">আমাদের সম্পর্কে</a><a href="#classes">শ্রেণি</a><a href="#admission">ভর্তি তথ্য</a><a href="#notice">নোটিশ</a><a href="#gallery">গ্যালারি</a><a href="#contact">যোগাযোগ</a>
 </nav>
 <main>
 <section id="home" class="panel">
-<h2>স্বাগতম</h2><p>GREEN CORDIAL SCHOOL AND NURANI ACADEMY-এর প্রাথমিক ওয়েবসাইটে আপনাকে স্বাগতম।</p>
-<div class="stats"><div class="stat"><b id="studentCount">০</b>নমুনা শিক্ষার্থী</div><div class="stat"><b>৩</b>শিক্ষা বিভাগ</div><div class="stat"><b>জানুয়ারি–ডিসেম্বর</b>শিক্ষাবর্ষ</div></div>
-<p class="muted">এটি প্রাথমিক ডেমো। এখানে যোগ করা তথ্য শুধু এই ব্রাউজার/ডিভাইসে থাকে; এখনো অনলাইন ডাটাবেজ বা নিরাপদ লগইন যুক্ত হয়নি।</p>
+<h2>স্বাগতম</h2>
+<p>GREEN CORDIAL SCHOOL AND NURANI ACADEMY-এর ওয়েবসাইটে আপনাকে স্বাগতম। আমাদের লক্ষ্য শিক্ষার্থীদের জ্ঞান, নৈতিকতা, সৃজনশীলতা ও মানবিক মূল্যবোধে সমৃদ্ধ করে গড়ে তোলা।</p>
+<div class="grid">
+<div class="tile"><b>৩টি বিভাগ</b>প্রাক-প্রাথমিক, প্রাথমিক ও নিম্ন মাধ্যমিক</div>
+<div class="tile"><b>Play – KG</b>প্রাক-প্রাথমিক শ্রেণি</div>
+<div class="tile"><b>Class 1 – 5</b>প্রাথমিক শ্রেণি</div>
+<div class="tile"><b>Class 6 – 8</b>নিম্ন মাধ্যমিক শ্রেণি</div>
+</div>
 </section>
-<section id="students" class="panel" hidden><h2>শিক্ষার্থী তালিকা (ডেমো)</h2>
-<label>শিক্ষার্থীর নাম</label><input id="sname" placeholder="নাম লিখুন">
-<label>শ্রেণি</label><select id="sclass"><option>Play</option><option>Nursery</option><option>KG</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option></select>
-<button class="action" onclick="addStudent()">শিক্ষার্থী যোগ করুন</button><div id="studentList"></div></section>
-<section id="attendance" class="panel" hidden><h2>উপস্থিতি</h2><p>উপস্থিতি ব্যবস্থাপনা পরবর্তী সংস্করণে যুক্ত করা হবে।</p></section>
-<section id="fees" class="panel" hidden><h2>বেতন ব্যবস্থাপনা</h2><p>বেতন ব্যবস্থাপনা পরবর্তী সংস্করণে যুক্ত করা হবে।</p></section>
-<section id="contact" class="panel" hidden><h2>যোগাযোগ</h2><p>ফোন: ০১৭২৭-২৮০৩১৮, ০১৯৯১-০৭৬২৭৬</p><p>ইমেইল: gcs1a2015@gmail.com</p><p>ঠিকানা: ১০৩, মুরাদপুর মাদ্রাসা রোড, জুরাইন, কদমতলী, ঢাকা-১২০৪।</p></section>
+<section id="about" class="panel"><h2>আমাদের সম্পর্কে</h2><p>GREEN CORDIAL SCHOOL AND NURANI ACADEMY একটি শিক্ষাপ্রতিষ্ঠান। শিক্ষার্থীদের মানসম্মত শিক্ষা, শৃঙ্খলা ও সুন্দর ভবিষ্যৎ গঠনে আমরা সচেষ্ট।</p><p class="callout">শিক্ষাবর্ষ: জানুয়ারি – ডিসেম্বর। প্রতিটি শ্রেণিতে Section A রয়েছে।</p></section>
+<section id="classes" class="panel"><h2>আমাদের শ্রেণিসমূহ</h2><div class="grid"><div class="tile">Play</div><div class="tile">Nursery</div><div class="tile">KG</div><div class="tile">Class 1</div><div class="tile">Class 2</div><div class="tile">Class 3</div><div class="tile">Class 4</div><div class="tile">Class 5</div><div class="tile">Class 6</div><div class="tile">Class 7</div><div class="tile">Class 8</div></div></section>
+<section id="admission" class="panel"><h2>ভর্তি তথ্য</h2><p>ভর্তি সংক্রান্ত তথ্য জানতে সরাসরি বিদ্যালয়ে যোগাযোগ করুন।</p><p><a href="tel:01727280318">০১৭২৭-২৮০৩১৮</a> | <a href="tel:01991076276">০১৯৯১-০৭৬২৭৬</a></p></section>
+<section id="notice" class="panel"><h2>নোটিশ বোর্ড</h2><p>নতুন নোটিশ প্রকাশিত হলে এখানে যুক্ত করা হবে।</p></section>
+<section id="gallery" class="panel"><h2>ফটো গ্যালারি</h2><p>বিদ্যালয়ের অনুষ্ঠান, শ্রেণিকক্ষ ও শিক্ষার্থীদের কার্যক্রমের ছবি শিগগিরই এখানে যুক্ত করা হবে।</p></section>
+<section id="contact" class="panel"><h2>যোগাযোগ</h2><p>ঠিকানা: ১০৩, মুরাদপুর মাদ্রাসা রোড, জুরাইন, কদমতলী, ঢাকা-১২০৪।</p><p>ফোন: <a href="tel:01727280318">০১৭২৭-২৮০৩১৮</a>, <a href="tel:01991076276">০১৯৯১-০৭৬২৭৬</a></p><p>ইমেইল: <a href="mailto:gcs1a2015@gmail.com">gcs1a2015@gmail.com</a></p></section>
 </main>
-<footer>© GREEN CORDIAL SCHOOL AND NURANI ACADEMY</footer>
-<script>
-function show(id){document.querySelectorAll('main section').forEach(x=>x.hidden=x.id!==id)}
-let students=JSON.parse(localStorage.getItem('gcs_students')||'[]');
-function render(){document.getElementById('studentCount').textContent=students.length.toLocaleString('bn-BD');document.getElementById('studentList').innerHTML=students.map((s,i)=>`<p>${i+1}. ${s.name} — ${s.cls}</p>`).join('')}
-function addStudent(){let name=document.getElementById('sname').value.trim();if(!name){alert('নাম লিখুন');return}students.push({name,cls:document.getElementById('sclass').value});localStorage.setItem('gcs_students',JSON.stringify(students));document.getElementById('sname').value='';render()}
-render();
-</script>
+<footer>© GREEN CORDIAL SCHOOL AND NURANI ACADEMY<br>১০৩, মুরাদপুর মাদ্রাসা রোড, জুরাইন, ঢাকা-১২০৪।</footer>
 </body></html>
